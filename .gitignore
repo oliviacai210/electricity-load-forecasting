@@ -1,0 +1,11 @@
+# files the notebook writes when run
+/SubmissionTemplate.xlsx
+/SubmissionTemplate_final.xlsx
+notebooks/SubmissionTemplate*.xlsx
+/out/
+notebooks/out/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
